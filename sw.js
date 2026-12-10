@@ -1,5 +1,5 @@
 // Anne'atomie : mode hors ligne. Changer VERSION à chaque mise à jour du site.
-const VERSION = 'v1';
+const VERSION = 'v2';
 const CACHE = 'anneatomie-' + VERSION;
 const FICHIERS = ['./', 'index.html', 'three.min.js', 'calques.js', 'recherche.js', 'quiz.js',
   'model.json', 'manifest.webmanifest', 'icones/apple-touch-icon.png', 'icones/icone-192.png', 'icones/icone-512.png'];
